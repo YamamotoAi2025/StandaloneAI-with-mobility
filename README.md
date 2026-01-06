@@ -1,7 +1,7 @@
 # StandaloneAI-with-mobility
 mobility with StandaloneAI
 Initial comit in this site of Notirus1
-
+https://github.com/YamamotoAi2025/Notiruss-1
 
 Lead 1 – Executive Declaration
 Standalone AI Vehicle – Prior Concept Declaration
